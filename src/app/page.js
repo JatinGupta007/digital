@@ -2,32 +2,20 @@
 
 import { useState } from "react";
 
-/* eslint-disable @next/next/no-img-element */
 import { FaFire, FaArrowRight, FaCog } from "react-icons/fa";
-import { FaPuzzlePiece, FaUsers } from "react-icons/fa";
-import { FaPlus, FaMinus } from "react-icons/fa";
 import { FaUser, FaCalendar } from "react-icons/fa";
 import {
   FaCheck,
   FaThumbsUp,
   FaStar,
   FaChevronRight,
-  FaMousePointer,
 } from "react-icons/fa";
 
-import {
-  FaFacebook,
-  FaGoogle,
-  FaTiktok,
-  FaTelegram,
-  FaTwitch,
-  FaSpotify,
-  FaTimes,
-} from "react-icons/fa";
-
-import { FaXTwitter } from "react-icons/fa6";
-import { FaSitemap, FaPlug, FaPaintBrush } from "react-icons/fa";
 import Image from "next/image";
+import CommunitySection from "@/components/CommunitySection";
+import ServiceSection from "@/components/ServiceSection";
+import FaqsSection from "@/components/FaqsSection";
+import IdeasSection from "@/components/IdeasSection";
 
 const testimonials = [
   {
@@ -171,11 +159,6 @@ const blogs = [
 
 export default function Home() {
   const [activeFilter, setActiveFilter] = useState("All Projects");
-  const [openIndex, setOpenIndex] = useState(0);
-
-  const toggleFAQ = (index) => {
-    setOpenIndex(openIndex === index ? -1 : index);
-  };
 
   const filters = [
     "All Projects",
@@ -185,8 +168,8 @@ export default function Home() {
   ];
 
   return (
-    <main>
-      <section className="min-h-screen flex items-center justify-center bg-linear-to-b from-gray-50 to-white px-4 py-20">
+    <main className="overflow-hidden">
+      <section className="lg:min-h-screen flex items-center justify-center bg-linear-to-b from-gray-50 to-white px-6 md:px-8 lg:px-16 py-16">
         <div className="max-w-5xl mx-auto text-center">
           {/* Badge */}
           <div className="inline-flex items-center gap-2 bg-white border border-gray-200 rounded-full px-6 py-3 mb-12 shadow-sm">
@@ -219,16 +202,15 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="py-20 px-4 bg-linear-to-b from-white to-gray-50">
+      <section className="py-16 px-6 md:px-8 lg:px-10 bg-linear-to-b from-white to-gray-50">
         <div
           style={{ backgroundImage: "url('/bg.png')", backgroundSize: "cover" }}
-          className="mx-auto px-30"
+          className="mx-auto md:px-16"
         >
           {/* Services Grid */}
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 mb-20">
             {/* Service 1 - Stand Out Web Design */}
             <div className="relative bg-[#f9f9f9] rounded-3xl p-8 shadow-lg hover:shadow-xl transition-shadow duration-300">
-              {/* Icon and Title */}
               <div className="absolute -left-16 flex items-start gap-4 mb-6 border rounded-full border-gray-300 p-1 bg-white pr-16">
                 <div className="bg-[#FF6B35] rounded-full p-4 shrink-0">
                   <FaCog className="text-white text-2xl" />
@@ -239,10 +221,10 @@ export default function Home() {
                   </h3>
                   <p className="text-gray-600">Brand Builder</p>
                 </div>
-              </div>
-
+              </div>{" "}
+              {/* Icon and Title */}
               {/* Preview Image */}
-              <div className="rounded-3xl p-6 mb-6 overflow-hidden mt-18">
+              <div className="rounded-3xl p-4 mb-6 overflow-hidden mt-18">
                 <div className="bg-white rounded-xl relative h-64">
                   {/* Simulated website preview */}
                   <div className="absolute inset-0 rounded-lg shadow-md p-4">
@@ -251,14 +233,13 @@ export default function Home() {
                         <div className="w-6 h-6 bg-[#FF6B35] rounded-full"></div>
                         <span className="font-bold text-sm">Creatii</span>
                       </div>
-                      <div className="flex gap-4 text-xs text-gray-600">
-                        <span>Features</span>
-                        <span>Solutions</span>
-                        <span>Testimonials</span>
-                        <span>Resources</span>
+                      <div className="flex justify-around items-center gap-4 text-xs text-gray-600">
+                        <p>Features</p>
+                        <p>Testimonials</p>
+                        <p>Resources</p>
                       </div>
                       <button className="text-xs bg-gray-100 px-3 py-1 rounded">
-                        Register Now
+                        Register
                       </button>
                     </div>
                     <div className="text-center mt-8">
@@ -281,7 +262,6 @@ export default function Home() {
                   </div>
                 </div>
               </div>
-
               {/* Description */}
               <h4 className="text-2xl font-bold text-gray-900 mb-4">
                 Stand Out Web Design
@@ -295,18 +275,18 @@ export default function Home() {
             {/* Service 2 - Smart Data & Strategy */}
             <div className="bg-[#f9f9f9] rounded-3xl p-8 shadow-lg hover:shadow-xl transition-shadow duration-300">
               {/* Preview Image - Analytics Dashboard */}
-              <div className="rounded-2xl relative h-96">
+              <div className="rounded-2xl relative h-86">
                 <div className="relative w-full">
                   {/* Chart Area */}
                   <Image
-                    src="/chart.png"
+                    src="/Chart.png"
                     width={700}
                     height={400}
                     alt="chart"
                   />
 
                   {/* CTA Button */}
-                  <div className="absolute bottom-4 -right-20">
+                  <div className="absolute bottom-0 -right-20">
                     <button className="bg-purple-600 text-white text px-6 py-2 rounded-xl shadow-lg flex items-center gap-2 hover:bg-purple-700 transition-colors">
                       <span>Sync data with strategies</span>
                     </button>
@@ -342,335 +322,12 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="py-20 px-4 bg-white">
-        <div className="max-w-7xl mx-auto">
-          <div className="flex gap-8 lg:gap-12 items-center">
-            {/* Left Column - Main Content */}
-            <div className="">
-              {/* Badge */}
-              <div className="inline-block bg-gray-100 rounded-full px-6 py-2 mb-6">
-                <span className="text-gray-700 font-medium">
-                  Our Community Is Here!
-                </span>
-              </div>
+      <CommunitySection />
 
-              {/* Heading */}
-              <h2 className="text-2xl sm:text-4xl lg:text-5xl font-bold text-gray-900 mb-6 leading-tight">
-                Creative Digital Solutions Build
-              </h2>
+      <ServiceSection />
 
-              {/* Description */}
-              <p className="text-gray-600 text-lg mb-8 leading-relaxed">
-                From sleek UI design to smooth user experiences, we provide
-                full-service digital solutions for startups and entreprise
-              </p>
-
-              {/* CTA Button */}
-              <button className="inline-flex items-center gap-5 text-gray-900 font-medium text-lg group">
-                <span>Join With Us</span>
-                <div className="bg-[#FF6B35] rounded-full p-4 group-hover:bg-[#ff8556] transition-colors">
-                  <FaChevronRight className="text-white text-sm" />
-                </div>
-              </button>
-            </div>
-
-            <div className="flex gap-6">
-              {/* Middle Column - Features */}
-              <div className="space-y-3 rounded-3xl bg-[#f9f9f9] p-4">
-                {/* Feature 1 */}
-                <div className="flex items-center gap-4 bg-white border border-gray-200 rounded-full p-1 hover:shadow-md transition-shadow w-70">
-                  <div className="bg-[#FF6B35] rounded-full p-4 shrink-0">
-                    <FaSitemap className="text-white text-xl" />
-                  </div>
-                  <span className="text-gray-900 font-semibold text-lg">
-                    Efficient Workflow
-                  </span>
-                </div>
-
-                {/* Feature 2 */}
-                <div className="flex items-center gap-4 bg-white border border-gray-200 rounded-full p-1 hover:shadow-md transition-shadow ml-10 w-70">
-                  <div className="bg-[#4F46E5] rounded-full p-4 shrink-0">
-                    <FaPlug className="text-white text-xl" />
-                  </div>
-                  <span className="text-gray-900 font-semibold text-lg">
-                    Smart Integrations
-                  </span>
-                </div>
-
-                {/* Feature 3 */}
-                <div className="flex items-center gap-4 bg-white border border-gray-200 rounded-full p-1 hover:shadow-md transition-shadow w-70">
-                  <div className="bg-[#9333EA] rounded-full p-4 shrink-0">
-                    <FaPaintBrush className="text-white text-xl" />
-                  </div>
-                  <span className="text-gray-900 font-semibold text-lg">
-                    Design Excellence
-                  </span>
-                </div>
-
-                {/* Info Box */}
-                <div className="mt-8">
-                  <h3 className="text-xl font-bold text-gray-900 mb-3">
-                    Digital Solutions, Real Impact
-                  </h3>
-                  <p className="text-gray-600 leading-relaxed">
-                    We help you bring ideas to life with speed, precision, and
-                    creativity.
-                  </p>
-                </div>
-              </div>
-
-              {/* Right Column - Image Card */}
-              <div>
-                <div className="relative">
-                  {/* Main Card */}
-                  <div className="bg-black rounded-3xl overflow-hidden shadow-2xl">
-                    {/* Top Badge */}
-                    <div className="absolute top-6 left-6 bg-white rounded-full px-6 py-2 shadow-lg z-10">
-                      <span className="text-gray-900 font-medium">
-                        Digitalize your ideas!
-                      </span>
-                    </div>
-
-                    {/* Image */}
-                    <div className="relative">
-                      <Image
-                        src="/home2.png"
-                        alt="Person working on laptop"
-                        className="w-180 h-90"
-                        width={160}
-                        height={200}
-                      />
-                    </div>
-
-                    {/* Bottom Badge */}
-                    <div className="absolute bottom-6 right-6 bg-white rounded-2xl px-6 py-3 shadow-lg">
-                      <span className="text-gray-900 font-medium">
-                        Our Community Is Here!
-                      </span>
-                    </div>
-                  </div>
-
-                  {/* Decorative Elements */}
-                  <div className="absolute -bottom-4 -right-4 w-24 h-24 bg-[#FF6B35] rounded-full opacity-20 blur-2xl"></div>
-                  <div className="absolute -top-4 -left-4 w-32 h-32 bg-purple-500 rounded-full opacity-10 blur-3xl"></div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section className="py-20 px-4 bg-linear-to-b from-gray-50 to-white">
-        <div className="max-w-7xl mx-auto">
-          {/* Header */}
-          <div className="text-center mb-16">
-            <div className="inline-block bg-white border border-gray-200 rounded-full px-6 py-3 mb-6 shadow-sm">
-              <span className="text-gray-800 font-medium">
-                Our Community Is Here!
-              </span>
-            </div>
-
-            <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 mb-6">
-              Design, Develop, and Grow
-            </h2>
-
-            <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-              We offer a complete suite of services to build and grow your
-              digital presence.
-            </p>
-          </div>
-
-          {/* Services Cards Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {/* Card 1 - Web Design */}
-            <div className="bg-gray-50 shadow rounded-3xl p-8 hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
-              {/* Illustration */}
-              <div className="bg-gray-50 rounded-2xl p-6 mb-6 h-64 relative overflow-hidden">
-                {/* Browser window mockup */}
-                <div className="bg-white rounded-lg p-3 h-full">
-                  {/* Browser dots */}
-                  <div className="flex gap-1.5 mb-3">
-                    <div className="w-2.5 h-2.5 bg-[#FF6B35] rounded-full"></div>
-                    <div className="w-2.5 h-2.5 bg-gray-300 rounded-full"></div>
-                    <div className="w-2.5 h-2.5 bg-gray-300 rounded-full"></div>
-                  </div>
-
-                  {/* Content lines */}
-                  <div className="space-y-2 mb-4">
-                    <div className="h-2 bg-gray-200 rounded w-3/4"></div>
-                    <div className="h-2 bg-gray-200 rounded w-1/2"></div>
-                  </div>
-
-                  {/* Orange button */}
-                  <div className="mb-4">
-                    <div className="h-6 bg-[#FF6B35] rounded w-20"></div>
-                  </div>
-
-                  {/* Content area */}
-                  <div className="bg-gray-100 rounded-lg h-24"></div>
-
-                  {/* Bottom section with dots and lines */}
-                  <div className="absolute bottom-6 right-6 space-y-2">
-                    <div className="flex gap-1 justify-end">
-                      <div className="w-2 h-2 bg-[#FF6B35] rounded-full"></div>
-                      <div className="w-2 h-2 bg-gray-300 rounded-full"></div>
-                      <div className="w-2 h-2 bg-gray-300 rounded-full"></div>
-                    </div>
-                    <div className="space-y-1.5">
-                      <div className="h-1.5 bg-gray-200 rounded w-20"></div>
-                      <div className="h-1.5 bg-gray-200 rounded w-16"></div>
-                    </div>
-                    <div className="h-5 bg-[#FF6B35] rounded w-16"></div>
-                  </div>
-                </div>
-              </div>
-
-              {/* Title */}
-              <h3 className="text-2xl font-bold text-gray-900 mb-3">
-                Web Design
-              </h3>
-
-              {/* Description */}
-              <p className="text-gray-600 font-medium leading-relaxed">
-                Modern and responsive layouts that blend aesthetics and
-                usability.
-              </p>
-            </div>
-
-            {/* Card 2 - Web Development */}
-            <div className="bg-gray-50 rounded-3xl p-8 shadow hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
-              {/* Illustration */}
-              <div className="bg-gray-50 rounded-2xl p-6 mb-6 h-64 relative overflow-hidden">
-                {/* Document mockup */}
-                <div className="bg-white rounded-lg shadow-md p-4 h-full">
-                  {/* Header with dot */}
-                  <div className="flex items-start gap-3 mb-4">
-                    <div className="w-8 h-8 bg-gray-100 rounded flex-shrink-0 flex items-center justify-center">
-                      <div className="w-3 h-3 bg-[#FF6B35] rounded-full"></div>
-                    </div>
-                    <div className="flex-1 space-y-2">
-                      <div className="h-2 bg-gray-200 rounded w-3/4"></div>
-                      <div className="h-2 bg-gray-200 rounded w-full"></div>
-                    </div>
-                  </div>
-
-                  {/* Content sections */}
-                  <div className="space-y-3">
-                    <div className="space-y-2">
-                      <div className="h-2 bg-gray-200 rounded w-full"></div>
-                      <div className="h-2 bg-gray-200 rounded w-5/6"></div>
-                      <div className="h-2 bg-gray-200 rounded w-4/5"></div>
-                    </div>
-
-                    <div className="space-y-2">
-                      <div className="h-2 bg-gray-200 rounded w-full"></div>
-                      <div className="h-2 bg-gray-200 rounded w-11/12"></div>
-                      <div className="h-2 bg-gray-200 rounded w-3/4"></div>
-                    </div>
-                  </div>
-
-                  {/* Sidebar elements */}
-                  <div className="absolute top-6 right-6 space-y-2">
-                    <div className="w-12 h-3 bg-gray-200 rounded"></div>
-                    <div className="w-12 h-3 bg-gray-200 rounded"></div>
-                  </div>
-                </div>
-              </div>
-
-              {/* Title */}
-              <h3 className="text-2xl font-bold text-gray-900 mb-3">
-                Web Development
-              </h3>
-
-              {/* Description */}
-              <p className="text-gray-600 font-medium leading-relaxed">
-                Custom, scalable, and performance-driven websites for every
-                need.
-              </p>
-            </div>
-
-            {/* Card 3 - Digital Marketing */}
-            <div className="bg-gray-50 rounded-3xl p-8 shadow hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
-              {/* Illustration */}
-              <div className="bg-gray-50 rounded-2xl p-6 mb-6 h-64 relative overflow-hidden">
-                {/* Social media mockup */}
-                <div className="bg-white rounded-lg shadow-md p-4 h-full relative">
-                  {/* Social icons floating around */}
-                  <div className="absolute top-4 left-4">
-                    <div className="w-8 h-8 bg-blue-500 rounded-full flex items-center justify-center">
-                      <FaFacebook className="text-white text-sm" />
-                    </div>
-                  </div>
-
-                  <div className="absolute top-4 right-4">
-                    <div className="w-8 h-8 bg-white border-2 border-gray-200 rounded-full flex items-center justify-center shadow">
-                      <FaGoogle className="text-sm" />
-                    </div>
-                  </div>
-
-                  <div className="absolute top-16 right-8">
-                    <div className="w-7 h-7 bg-black rounded-full flex items-center justify-center">
-                      <FaTiktok className="text-white text-xs" />
-                    </div>
-                  </div>
-
-                  <div className="absolute top-24 left-6">
-                    <div className="w-7 h-7 bg-green-500 rounded-full flex items-center justify-center">
-                      <FaSpotify className="text-white text-xs" />
-                    </div>
-                  </div>
-
-                  <div className="absolute bottom-16 left-4">
-                    <div className="w-7 h-7 bg-black rounded-full flex items-center justify-center">
-                      <FaXTwitter className="text-white text-xs" />
-                    </div>
-                  </div>
-
-                  <div className="absolute top-20 right-4">
-                    <div className="w-7 h-7 bg-blue-400 rounded-full flex items-center justify-center">
-                      <FaTelegram className="text-white text-xs" />
-                    </div>
-                  </div>
-
-                  <div className="absolute bottom-12 right-6">
-                    <div className="w-7 h-7 bg-purple-500 rounded-full flex items-center justify-center">
-                      <FaTwitch className="text-white text-xs" />
-                    </div>
-                  </div>
-
-                  {/* Center content card */}
-                  <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-white rounded-lg shadow-lg p-3 w-32 border border-gray-100">
-                    <div className="flex gap-1 mb-2">
-                      <div className="w-2 h-2 bg-[#FF6B35] rounded-full"></div>
-                      <div className="w-2 h-2 bg-gray-300 rounded-full"></div>
-                      <div className="w-2 h-2 bg-gray-300 rounded-full"></div>
-                    </div>
-                    <div className="space-y-1.5">
-                      <div className="h-1.5 bg-gray-200 rounded"></div>
-                      <div className="h-1.5 bg-gray-200 rounded w-3/4"></div>
-                    </div>
-                    <div className="bg-gray-100 rounded h-12 mt-2"></div>
-                  </div>
-                </div>
-              </div>
-
-              {/* Title */}
-              <h3 className="text-2xl font-bold text-gray-900 mb-3">
-                Digital Marketing
-              </h3>
-
-              {/* Description */}
-              <p className="text-gray-600 font-medium leading-relaxed">
-                Campaigns that reach the right audience and deliver measurable
-                results.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section className="py-20 px-4 bg-white">
-        <div className="max-w-7xl mx-auto">
+      <section className="py-16 px-6 md:px-8 lg:px-16 bg-white">
+        <div className="mx-auto">
           {/* Stats and CTA Section */}
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-10">
             <div className="flex gap-10">
@@ -795,7 +452,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="py-20 px-4 bg-gray-50">
+      <section className="py-16 px-6 md:px-8 lg:px-16  bg-gray-50">
         <div className="max-w-7xl mx-auto">
           {/* Filter Tabs */}
           <div className="flex flex-wrap gap-3 mb-12">
@@ -965,386 +622,12 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="py-20 px-4 bg-white">
-        <div className="max-w-7xl mx-auto">
-          {/* Main Content Grid */}
-          <div className="flex gap-12 lg:gap-20">
-            {/* Left Column */}
-            <div className="w-xl">
-              {/* Badge */}
-              <div className="inline-block bg-white border border-gray-200 rounded-full px-6 py-3 mb-6">
-                <span className="text-gray-800 font-medium">
-                  Empowering Your Digital Journey
-                </span>
-              </div>
+      <IdeasSection />
 
-              {/* Main Heading */}
-              <h2 className="text-2xl sm:text-4xl lg:text-5xl font-bold text-gray-900 mb-6 leading-tight">
-                Transforming Ideas into Impactful Digital Experiences
-              </h2>
+      <FaqsSection faqs={faqs} />
 
-              {/* Description */}
-              <p className="text-gray-600 text-lg mb-12 leading-relaxed">
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit
-                tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.
-              </p>
-
-              {/* Features List */}
-              <div className="space-y-3 flex items-start flex-col">
-                {/* Feature 1 */}
-                <div className="flex items-center gap-4 border p-1 border-gray-200 rounded-full pr-40">
-                  <div className="bg-[#FF6B35] rounded-full p-4 shrink-0">
-                    <FaCheck className="text-white text-2xl" />
-                  </div>
-                  <span className="text-gray-900 font-semibold text-lg">
-                    Tailored Strategies for Goals
-                  </span>
-                </div>
-
-                {/* Feature 2 */}
-                <div className="flex items-center gap-4 border p-1 border-gray-200 rounded-full pr-30">
-                  <div className="bg-purple-600 rounded-full p-4 flex-shrink-0">
-                    <FaPuzzlePiece className="text-white text-2xl" />
-                  </div>
-                  <span className="text-gray-900 font-semibold text-lg">
-                    Cross Functional Expertise
-                  </span>
-                </div>
-
-                {/* Feature 3 */}
-                <div className="flex items-center gap-4 border p-1 border-gray-200 rounded-full pr-20">
-                  <div className="bg-blue-600 rounded-full p-4 flex-shrink-0">
-                    <FaUsers className="text-white text-2xl" />
-                  </div>
-                  <span className="text-gray-900 font-semibold text-lg">
-                    Seamless Collaboration
-                  </span>
-                </div>
-              </div>
-            </div>
-
-            {/* Right Column - Visual Elements */}
-            <div>
-              {/* Top Row - Two Cards */}
-              <div className="flex gap-6 mb-6 relative justify-end ">
-                {/* Circular Chart Card */}
-                <Image
-                  src="/Made.png"
-                  alt="card"
-                  width={250}
-                  height={200}
-                  className="rounded-3xl"
-                />
-
-                {/* Analytics Card */}
-                <div className="flex flex-col justify-end bg-gray-50 rounded-3xl relative">
-                  <Image
-                    src="/Dashboard.png"
-                    width={300}
-                    height={200}
-                    alt="dash"
-                    className="ml-6 rounded-r-2xl"
-                  />
-                  <p className="text-2xl bg-white absolute opacity-60 p-3 rounded w-full">Fast Integrations</p>
-                </div>
-              </div>
-
-              {/* Bottom Row */}
-              <div className="flex gap-10">
-                <div className="relative">
-                  <Image
-                    src="/Dashboard.png"
-                    width={400}
-                    height={200}
-                    alt="dash"
-                    className="ml-16"
-                  />
-                  <div className="mt-8 absolute bottom-0 w-full bg-gray-50 backdrop-blur-2xl p-3 rounded-3xl shadow-4xl opacity-80 shadow-white">
-                    <h3 className="text-xl font-bold text-gray-900 mb-3">
-                      Great Design
-                    </h3>
-                    <p className="text-gray-900 text-lg font-medium leading-relaxed">
-                      Intuitive interfaces that drive engagement and elevate
-                      brand identity.
-                    </p>
-                  </div>
-                </div>
-                <Image
-                  src="/home2.png"
-                  alt="image"
-                  width={350}
-                  height={200}
-                  className="rounded-4xl relative"
-                />
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section className="py-20 px-4 bg-gradient-to-b from-white to-gray-50 relative overflow-hidden">
-        {/* Floating Avatar Images */}
-        <div className="absolute top-20 left-32 w-16 h-16 rounded-full overflow-hidden border-4 border-white shadow-lg hidden lg:block">
-          <img
-            src="https://randomuser.me/api/portraits/women/65.jpg"
-            alt="Team member"
-            className="w-full h-full object-cover"
-          />
-        </div>
-
-        <div className="absolute top-32 right-32 w-16 h-16 rounded-full overflow-hidden border-4 border-white shadow-lg hidden lg:block">
-          <img
-            src="https://randomuser.me/api/portraits/women/44.jpg"
-            alt="Team member"
-            className="w-full h-full object-cover"
-          />
-        </div>
-
-        <div className="absolute top-64 left-64 w-16 h-16 rounded-full overflow-hidden border-4 border-white shadow-lg hidden lg:block">
-          <img
-            src="https://randomuser.me/api/portraits/men/32.jpg"
-            alt="Team member"
-            className="w-full h-full object-cover"
-          />
-        </div>
-
-        <div className="absolute top-56 right-48 w-16 h-16 rounded-full overflow-hidden border-4 border-white shadow-lg hidden lg:block">
-          <img
-            src="https://randomuser.me/api/portraits/men/86.jpg"
-            alt="Team member"
-            className="w-full h-full object-cover"
-          />
-        </div>
-
-        <div className="absolute bottom-40 right-64 w-16 h-16 rounded-full overflow-hidden border-4 border-white shadow-lg hidden lg:block">
-          <img
-            src="https://randomuser.me/api/portraits/men/54.jpg"
-            alt="Team member"
-            className="w-full h-full object-cover"
-          />
-        </div>
-
-        {/* Floating Question Bubbles */}
-        <div className="absolute top-28 left-48 hidden lg:block">
-          <div className="relative">
-            <div className="bg-purple-600 text-white px-6 py-3 rounded-full text-sm font-medium shadow-lg">
-              How long does a project take?
-            </div>
-            <div className="absolute -bottom-2 left-8 w-4 h-4 bg-purple-600 transform rotate-45"></div>
-          </div>
-        </div>
-
-        <div className="absolute bottom-52 right-40 hidden lg:block">
-          <div className="relative">
-            <div className="bg-purple-600 text-white px-6 py-3 rounded-full text-sm font-medium shadow-lg">
-              Can you customize the design?
-            </div>
-            <div className="absolute -top-2 right-8 w-4 h-4 bg-purple-600 transform rotate-45"></div>
-          </div>
-        </div>
-
-        <div className="max-w-6xl mx-auto">
-          {/* Header */}
-          <div className="text-center mb-16">
-            <div className="inline-block bg-white border border-gray-200 rounded-full px-6 py-3 mb-6 shadow-sm">
-              <span className="text-gray-800 font-medium">
-                Empowering Your Digital Journey
-              </span>
-            </div>
-
-            <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 mb-6">
-              Frequently Asked Questions
-            </h2>
-
-            <p className="text-gray-600 text-lg max-w-3xl mx-auto leading-relaxed">
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit
-              tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.
-            </p>
-          </div>
-
-          {/* FAQ Grid */}
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-            {/* Left Column - First FAQ (Expanded) */}
-            <div className="space-y-4">
-              <div className="bg-white rounded-3xl shadow-lg overflow-hidden border border-gray-100">
-                <button
-                  onClick={() => toggleFAQ(0)}
-                  className={`w-full flex items-center justify-between p-6 text-left transition-colors ${
-                    openIndex === 0
-                      ? "bg-[#FF6B35] text-white"
-                      : "bg-white text-gray-900 hover:bg-gray-50"
-                  }`}
-                >
-                  <span className="font-semibold text-lg pr-4">
-                    {faqs[0].question}
-                  </span>
-                  {openIndex === 0 ? (
-                    <FaMinus className="text-xl flex-shrink-0" />
-                  ) : (
-                    <FaPlus className="text-[#FF6B35] text-xl flex-shrink-0" />
-                  )}
-                </button>
-
-                {openIndex === 0 && (
-                  <div className="p-6 bg-white">
-                    <p className="text-gray-600 leading-relaxed">
-                      {faqs[0].answer}
-                    </p>
-                  </div>
-                )}
-              </div>
-
-              {/* Second FAQ */}
-              <div className="bg-white rounded-3xl shadow-lg overflow-hidden border border-gray-100">
-                <button
-                  onClick={() => toggleFAQ(1)}
-                  className={`w-full flex items-center justify-between p-6 text-left transition-colors ${
-                    openIndex === 1
-                      ? "bg-[#FF6B35] text-white"
-                      : "bg-white text-gray-900 hover:bg-gray-50"
-                  }`}
-                >
-                  <span className="font-semibold text-lg pr-4">
-                    {faqs[1].question}
-                  </span>
-                  {openIndex === 1 ? (
-                    <FaMinus className="text-xl flex-shrink-0" />
-                  ) : (
-                    <FaPlus className="text-[#FF6B35] text-xl flex-shrink-0" />
-                  )}
-                </button>
-
-                {openIndex === 1 && (
-                  <div className="p-6 bg-white">
-                    <p className="text-gray-600 leading-relaxed">
-                      {faqs[1].answer}
-                    </p>
-                  </div>
-                )}
-              </div>
-
-              {/* Third FAQ */}
-              <div className="bg-white rounded-3xl shadow-lg overflow-hidden border border-gray-100">
-                <button
-                  onClick={() => toggleFAQ(2)}
-                  className={`w-full flex items-center justify-between p-6 text-left transition-colors ${
-                    openIndex === 2
-                      ? "bg-[#FF6B35] text-white"
-                      : "bg-white text-gray-900 hover:bg-gray-50"
-                  }`}
-                >
-                  <span className="font-semibold text-lg pr-4">
-                    {faqs[2].question}
-                  </span>
-                  {openIndex === 2 ? (
-                    <FaMinus className="text-xl flex-shrink-0" />
-                  ) : (
-                    <FaPlus className="text-[#FF6B35] text-xl flex-shrink-0" />
-                  )}
-                </button>
-
-                {openIndex === 2 && (
-                  <div className="p-6 bg-white">
-                    <p className="text-gray-600 leading-relaxed">
-                      {faqs[2].answer}
-                    </p>
-                  </div>
-                )}
-              </div>
-            </div>
-
-            {/* Right Column - Duplicate FAQs */}
-            <div className="space-y-4">
-              <div className="bg-white rounded-3xl shadow-lg overflow-hidden border border-gray-100">
-                <button
-                  onClick={() => toggleFAQ(3)}
-                  className={`w-full flex items-center justify-between p-6 text-left transition-colors ${
-                    openIndex === 3
-                      ? "bg-[#FF6B35] text-white"
-                      : "bg-white text-gray-900 hover:bg-gray-50"
-                  }`}
-                >
-                  <span className="font-semibold text-lg pr-4">
-                    {faqs[0].question}
-                  </span>
-                  {openIndex === 3 ? (
-                    <FaMinus className="text-xl flex-shrink-0" />
-                  ) : (
-                    <FaPlus className="text-[#FF6B35] text-xl flex-shrink-0" />
-                  )}
-                </button>
-
-                {openIndex === 3 && (
-                  <div className="p-6 bg-white">
-                    <p className="text-gray-600 leading-relaxed">
-                      {faqs[0].answer}
-                    </p>
-                  </div>
-                )}
-              </div>
-
-              <div className="bg-white rounded-3xl shadow-lg overflow-hidden border border-gray-100">
-                <button
-                  onClick={() => toggleFAQ(4)}
-                  className={`w-full flex items-center justify-between p-6 text-left transition-colors ${
-                    openIndex === 4
-                      ? "bg-[#FF6B35] text-white"
-                      : "bg-white text-gray-900 hover:bg-gray-50"
-                  }`}
-                >
-                  <span className="font-semibold text-lg pr-4">
-                    {faqs[1].question}
-                  </span>
-                  {openIndex === 4 ? (
-                    <FaMinus className="text-xl flex-shrink-0" />
-                  ) : (
-                    <FaPlus className="text-[#FF6B35] text-xl flex-shrink-0" />
-                  )}
-                </button>
-
-                {openIndex === 4 && (
-                  <div className="p-6 bg-white">
-                    <p className="text-gray-600 leading-relaxed">
-                      {faqs[1].answer}
-                    </p>
-                  </div>
-                )}
-              </div>
-
-              <div className="bg-white rounded-3xl shadow-lg overflow-hidden border border-gray-100">
-                <button
-                  onClick={() => toggleFAQ(5)}
-                  className={`w-full flex items-center justify-between p-6 text-left transition-colors ${
-                    openIndex === 5
-                      ? "bg-[#FF6B35] text-white"
-                      : "bg-white text-gray-900 hover:bg-gray-50"
-                  }`}
-                >
-                  <span className="font-semibold text-lg pr-4">
-                    {faqs[2].question}
-                  </span>
-                  {openIndex === 5 ? (
-                    <FaMinus className="text-xl flex-shrink-0" />
-                  ) : (
-                    <FaPlus className="text-[#FF6B35] text-xl flex-shrink-0" />
-                  )}
-                </button>
-
-                {openIndex === 5 && (
-                  <div className="p-6 bg-white">
-                    <p className="text-gray-600 leading-relaxed">
-                      {faqs[2].answer}
-                    </p>
-                  </div>
-                )}
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section className="py-20 px-4 bg-white">
-        <div className="max-w-7xl mx-auto">
+      <section className="py-16 px-6 md:px-8 lg:px-16 bg-white">
+        <div className="mx-auto">
           {/* Header */}
           <div className="text-center mb-16">
             <div className="inline-block bg-white border border-gray-200 rounded-full px-6 py-3 mb-6 shadow-sm">

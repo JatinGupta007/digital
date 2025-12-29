@@ -1,7 +1,7 @@
-import Navbar from "./components/Header";
+import Navbar from "@/components/Header";
 
 import "./globals.css";
-import CTAFooter from "./components/Footer";
+import CTAFooter from "@/components/Footer";
 
 
 
