@@ -85,7 +85,7 @@ const pricingPlans = [
 export default function PricingSection() {
   
   return (
-    <main>
+    <main className="overflow-hidden">
       <HeroSection data={pricingSectionData} />
 
       <IdeasSection />

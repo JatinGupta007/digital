@@ -169,6 +169,7 @@ export default function Home() {
 
   return (
     <main className="overflow-hidden">
+      {/* Hero Section */}
       <section className="lg:min-h-screen flex items-center justify-center bg-linear-to-b from-gray-50 to-white px-6 md:px-8 lg:px-16 py-16">
         <div className="max-w-5xl mx-auto text-center">
           {/* Badge */}
@@ -181,14 +182,14 @@ export default function Home() {
           </div>
 
           {/* Main Heading */}
-          <h1 className="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-bold text-gray-900 mb-8 leading-tight">
+          <h1 className="text-4xl md:text-7xl lg:text-8xl font-bold text-gray-900 mb-8 leading-tight">
             Innovation for Your
             <br />
             Business Growth
           </h1>
 
           {/* Subheading */}
-          <p className="text-lg sm:text-xl text-gray-600 mb-12 max-w-3xl mx-auto leading-relaxed">
+          <p className="text-lg md:text-xl text-gray-600 mb-12 max-w-3xl mx-auto leading-relaxed">
             We craft visually appealing and user focused websites that
             <br className="hidden sm:block" />
             elevate your brand and engage your audience.
@@ -202,6 +203,7 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Services Section */}
       <section className="py-16 px-6 md:px-8 lg:px-10 bg-linear-to-b from-white to-gray-50">
         <div
           style={{ backgroundImage: "url('/bg.png')", backgroundSize: "cover" }}
@@ -210,13 +212,13 @@ export default function Home() {
           {/* Services Grid */}
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 mb-20">
             {/* Service 1 - Stand Out Web Design */}
-            <div className="relative bg-[#f9f9f9] rounded-3xl p-8 shadow-lg hover:shadow-xl transition-shadow duration-300">
-              <div className="absolute -left-16 flex items-start gap-4 mb-6 border rounded-full border-gray-300 p-1 bg-white pr-16">
+            <div className="relative bg-[#f9f9f9] rounded-3xl md:p-8 p-6 shadow-lg hover:shadow-xl transition-shadow duration-300">
+              <div className="absolute left-0 md:-left-16 flex items-start gap-4 mb-6 border rounded-full border-gray-300 p-1 bg-white pr-16">
                 <div className="bg-[#FF6B35] rounded-full p-4 shrink-0">
                   <FaCog className="text-white text-2xl" />
                 </div>
                 <div>
-                  <h3 className="text-xl font-bold text-gray-900 mb-2">
+                  <h3 className="text-lg md:text-xl font-bold text-gray-900 mb-2">
                     Stunning Web Design
                   </h3>
                   <p className="text-gray-600">Brand Builder</p>
@@ -224,8 +226,8 @@ export default function Home() {
               </div>{" "}
               {/* Icon and Title */}
               {/* Preview Image */}
-              <div className="rounded-3xl p-4 mb-6 overflow-hidden mt-18">
-                <div className="bg-white rounded-xl relative h-64">
+              <div className="rounded-3xl md:p-4 py-6 mb-6 overflow-hidden mt-18">
+                <div className="bg-white rounded-xl relative h-70 md:h-64">
                   {/* Simulated website preview */}
                   <div className="absolute inset-0 rounded-lg shadow-md p-4">
                     <div className="flex items-center justify-between mb-6">
@@ -233,7 +235,7 @@ export default function Home() {
                         <div className="w-6 h-6 bg-[#FF6B35] rounded-full"></div>
                         <span className="font-bold text-sm">Creatii</span>
                       </div>
-                      <div className="flex justify-around items-center gap-4 text-xs text-gray-600">
+                      <div className="hidden md:flex justify-around items-center gap-4 text-xs text-gray-600">
                         <p>Features</p>
                         <p>Testimonials</p>
                         <p>Resources</p>
@@ -273,7 +275,7 @@ export default function Home() {
             </div>
 
             {/* Service 2 - Smart Data & Strategy */}
-            <div className="bg-[#f9f9f9] rounded-3xl p-8 shadow-lg hover:shadow-xl transition-shadow duration-300">
+            <div className="bg-[#f9f9f9] rounded-3xl md:p-8 p-6 shadow-lg hover:shadow-xl transition-shadow duration-300">
               {/* Preview Image - Analytics Dashboard */}
               <div className="rounded-2xl relative h-86">
                 <div className="relative w-full">
@@ -286,7 +288,7 @@ export default function Home() {
                   />
 
                   {/* CTA Button */}
-                  <div className="absolute bottom-0 -right-20">
+                  <div className="absolute -bottom-16 -right-5 md:bottom-0 md:-right-20">
                     <button className="bg-purple-600 text-white text px-6 py-2 rounded-xl shadow-lg flex items-center gap-2 hover:bg-purple-700 transition-colors">
                       <span>Sync data with strategies</span>
                     </button>
@@ -326,6 +328,7 @@ export default function Home() {
 
       <ServiceSection />
 
+      {/* Stats and testimonials Section */}
       <section className="py-16 px-6 md:px-8 lg:px-16 bg-white">
         <div className="mx-auto">
           {/* Stats and CTA Section */}
@@ -333,11 +336,11 @@ export default function Home() {
             <div className="flex gap-10">
               {/* Stat 1 - Projects Completed */}
               <div className="flex items-start gap-4">
-                <div className="bg-[#FF6B35] rounded-full p-3   shrink-0">
+                <div className="bg-[#FF6B35] rounded-full p-3 shrink-0">
                   <FaCheck className="text-white text-xl" />
                 </div>
                 <div>
-                  <h3 className="text-5xl sm:text-6xl font-bold text-gray-900 mb-2">
+                  <h3 className="text-4xl md:text-6xl font-bold text-gray-900 mb-2">
                     120+
                   </h3>
                   <p className="text-gray-600 text-lg">Project Completed</p>
@@ -350,7 +353,7 @@ export default function Home() {
                   <FaThumbsUp className="text-white text-xl" />
                 </div>
                 <div>
-                  <h3 className="text-5xl sm:text-6xl font-bold text-gray-900 mb-2">
+                  <h3 className="text-4xl md:text-6xl font-bold text-gray-900 mb-2">
                     95%
                   </h3>
                   <p className="text-gray-600 text-lg">Client Satisfactions</p>
@@ -359,7 +362,7 @@ export default function Home() {
             </div>
 
             {/* CTA Card */}
-            <div className="bg-gray-50 rounded-3xl p-6 relative">
+            <div className="bg-gray-50 rounded-3xl p-6 relative hidden md:block">
               <p className="text-gray-900 text-3xl mb-4 leading-relaxed">
                 We help you{" "}
                 <span className="bg-blue-600 text-white px-2 py-1 font-semibold">
@@ -368,7 +371,7 @@ export default function Home() {
                 and website product
               </p>
 
-              <button className="absolute -right-7 bg-purple-600 text-white px-8 py-3 rounded-3xl font-medium hover:bg-purple-700 transition-colors w-full sm:w-auto">
+              <button className="absolute md:-right-7 bg-purple-600 text-white md:px-8 px-4 py-3 rounded-3xl font-medium hover:bg-purple-700 transition-colors w-full sm:w-auto">
                 Driving Results Through Design
               </button>
             </div>
@@ -378,11 +381,11 @@ export default function Home() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-20 bg-[#f9f9f9] p-7 rounded-3xl">
             {/* Left Column - Heading */}
             <div className="lg:col-span-5">
-              <div className="inline-block bg-white border border-gray-200 rounded-full px-6 py-2 mb-6">
+              <div className="inline-block bg-white border border-gray-200 rounded-full md:px-6 px-4 py-2 mb-6">
                 <span className="text-gray-700 font-medium">Testimonials</span>
               </div>
 
-              <h2 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4">
+              <h2 className="text-3xl md:text-5xl font-bold text-gray-900 mb-4">
                 What our client say{" "}
                 <span className="bg-yellow-200 px-2">Working with us</span>
               </h2>
@@ -452,10 +455,11 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Portfolio Section */}
       <section className="py-16 px-6 md:px-8 lg:px-16  bg-gray-50">
         <div className="max-w-7xl mx-auto">
           {/* Filter Tabs */}
-          <div className="flex flex-wrap gap-3 mb-12">
+          <div className="flex flex-wrap items-center justify-center gap-3 mb-12">
             {filters.map((filter) => (
               <button
                 key={filter}
@@ -472,7 +476,7 @@ export default function Home() {
           </div>
 
           {/* Projects Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 items-center justify-center gap-8">
             {projects.map((project, index) => (
               <div
                 key={project.id}
@@ -626,6 +630,7 @@ export default function Home() {
 
       <FaqsSection faqs={faqs} />
 
+      {/* projects Section */}
       <section className="py-16 px-6 md:px-8 lg:px-16 bg-white">
         <div className="mx-auto">
           {/* Header */}
@@ -681,12 +686,12 @@ export default function Home() {
                   </div>
 
                   {/* Title */}
-                  <h3 className="text-xl font-bold text-gray-900 mb-3 leading-tight group-hover:text-[#FF6B35] transition-colors">
+                  <h3 className="text-lg md:text-xl font-bold text-gray-900 mb-3 leading-tight group-hover:text-[#FF6B35] transition-colors">
                     {blog.title}
                   </h3>
 
                   {/* Excerpt */}
-                  <p className="text-gray-600 mb-4 leading-relaxed">
+                  <p className="text-gray-600 mb-4 leading-relaxed text-sm md:text-base">
                     {blog.excerpt}
                   </p>
 

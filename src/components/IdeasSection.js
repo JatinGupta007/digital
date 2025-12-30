@@ -30,7 +30,7 @@ export default function IdeasSection(){
             {/* Features List */}
             <div className="space-y-3 flex items-start flex-col">
               {/* Feature 1 */}
-              <div className="flex items-center gap-4 border p-1 border-gray-200 rounded-full pr-40">
+              <div className="flex items-center gap-4 border p-1 border-gray-200 rounded-full pr-10 md:pr-40">
                 <div className="bg-[#FF6B35] rounded-full p-4 shrink-0">
                   <FaCheck className="text-white text-2xl" />
                 </div>
@@ -40,7 +40,7 @@ export default function IdeasSection(){
               </div>
 
               {/* Feature 2 */}
-              <div className="flex items-center gap-4 border p-1 border-gray-200 rounded-full pr-30">
+              <div className="flex items-center gap-4 border p-1 border-gray-200 rounded-full md:pr-30 pr-8">
                 <div className="bg-purple-600 rounded-full p-4 flex-shrink-0">
                   <FaPuzzlePiece className="text-white text-2xl" />
                 </div>
@@ -50,7 +50,7 @@ export default function IdeasSection(){
               </div>
 
               {/* Feature 3 */}
-              <div className="flex items-center gap-4 border p-1 border-gray-200 rounded-full pr-20">
+              <div className="flex items-center gap-4 border p-1 border-gray-200 rounded-full md:pr-20 pr-6">
                 <div className="bg-blue-600 rounded-full p-4 flex-shrink-0">
                   <FaUsers className="text-white text-2xl" />
                 </div>
@@ -64,14 +64,14 @@ export default function IdeasSection(){
           {/* Right Column - Visual Elements */}
           <div>
             {/* Top Row - Two Cards */}
-            <div className="flex gap-6 mb-6 relative justify-end ">
+            <div className="flex flex-col md:flex-row gap-6 mb-6 relative justify-end ">
               {/* Circular Chart Card */}
               <Image
                 src="/Made.png"
                 alt="card"
                 width={250}
                 height={200}
-                className="rounded-3xl"
+                className="rounded-3xl w-full md:w-auto"
               />
 
               {/* Analytics Card */}
@@ -90,14 +90,14 @@ export default function IdeasSection(){
             </div>
 
             {/* Bottom Row */}
-            <div className="flex gap-10">
-              <div className="relative">
+            <div className="flex flex-col md:flex-row gap-10">
+              <div className="relative order-2 md:order-1">
                 <Image
                   src="/Dashboard.png"
                   width={400}
                   height={200}
                   alt="dash"
-                  className="ml-16"
+                  className="md:ml-16"
                 />
                 <div className="mt-8 absolute bottom-0 w-full bg-gray-50 backdrop-blur-2xl p-3 rounded-3xl shadow-4xl opacity-80 shadow-white">
                   <h3 className="text-xl font-bold text-gray-900 mb-3">
@@ -114,7 +114,7 @@ export default function IdeasSection(){
                 alt="image"
                 width={350}
                 height={200}
-                className="rounded-4xl relative"
+                className="rounded-4xl relative order-1 md:order-2"
               />
             </div>
           </div>

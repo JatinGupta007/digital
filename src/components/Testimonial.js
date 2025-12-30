@@ -54,7 +54,7 @@ export default function TestimonialsSection({testimonialsData}) {
               {testimonials.map((item, i) => (
                 <div
                   key={i}
-                  className="min-w-[280px] bg-white rounded-2xl p-6 shadow-lg"
+                  className="min-w-70 bg-white rounded-2xl p-6 shadow-lg"
                 >
                   {/* Stars */}
                   <div className="flex gap-1 text-orange-500 mb-3">

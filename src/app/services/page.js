@@ -111,11 +111,11 @@ export default function Services() {
           </div>
 
           {/* Solutions Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
             {solutions.map((solution) => (
               <div
                 key={solution.id}
-                className={`group rounded-3xl p-8 transition-all duration-300 hover:shadow-2xl hover:-translate-y-1bg-gray-50 text-gray-900 hover:bg-[#FF6B35] hover:text-white`}
+                className={`group rounded-3xl lg:p-8 transition-all duration-300 hover:shadow-2xl hover:-translate-y-1bg-gray-50 text-gray-900 hover:bg-[#FF6B35] hover:text-white`}
               >
                 {/* Icon */}
                 <div

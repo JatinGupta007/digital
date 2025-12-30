@@ -50,7 +50,7 @@ export default function WorkShowcase() {
                   <FaCheck className="text-white text-xl" />
                 </div>
                 <div>
-                  <h3 className="text-5xl sm:text-6xl font-bold text-gray-900 mb-2">
+                  <h3 className="text-4xl md:text-6xl font-bold text-gray-900 mb-2">
                     120+
                   </h3>
                   <p className="text-gray-600 text-lg">Project Completed</p>
@@ -63,7 +63,7 @@ export default function WorkShowcase() {
                   <FaThumbsUp className="text-white text-xl" />
                 </div>
                 <div>
-                  <h3 className="text-5xl sm:text-6xl font-bold text-gray-900 mb-2">
+                  <h3 className="text-4xl md:text-6xl font-bold text-gray-900 mb-2">
                     95%
                   </h3>
                   <p className="text-gray-600 text-lg">Client Satisfactions</p>
@@ -72,7 +72,7 @@ export default function WorkShowcase() {
             </div>
 
             {/* CTA Card */}
-            <div className="bg-gray-50 rounded-3xl p-6 relative">
+            <div className="bg-gray-50 rounded-3xl p-6 relative hidden md:block">
               <p className="text-gray-900 text-3xl mb-4 leading-relaxed">
                 We help you{" "}
                 <span className="bg-blue-600 text-white px-2 py-1 font-semibold">
@@ -105,9 +105,9 @@ export default function WorkShowcase() {
           </div>
 
           {/* Portfolio Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-6 mb-8">
+          <div className="grid grid-cols-1 md:grid-cols-12 gap-6 mb-8">
             {/* Item 1 - Dashboard Preview */}
-            <div className="bg-white rounded-3xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-2 lg:col-span-3">
+            <div className="bg-white rounded-3xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-2 md:col-span-6 lg:col-span-3">
               <div className="mb-4">
                 <span className="bg-yellow-200 text-gray-900 px-4 py-2 rounded-full text-sm font-medium">
                   Web Design
@@ -123,7 +123,7 @@ export default function WorkShowcase() {
             </div>
 
             {/* Item 2 - Salesku Dashboard */}
-            <div className="col-span-3 bg-white rounded-3xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
+            <div className="lg:col-span-3 md:col-span-6 bg-white rounded-3xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
               <div className="bg-gray-100 rounded-2xl p-4 overflow-hidden">
                 <img
                   src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=400&fit=crop"
@@ -133,7 +133,7 @@ export default function WorkShowcase() {
               </div>
             </div>
 
-            <div className="lg:col-span-6 flex flex-col gap-6">
+            <div className="lg:col-span-6 md:col-span-12 flex flex-col gap-6">
               {/* Item 3 - Website Mockup */}
               <div className="bg-white rounded-3xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
                 <div className="bg-gray-100 rounded-2xl p-4 overflow-hidden">
@@ -148,7 +148,7 @@ export default function WorkShowcase() {
               </div>
 
               {/* Item 4 - Mobile Dashboard */}
-              <div className="bg-white rounded-3xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
+              <div className="lg:col-span-6 md:col-span-12 bg-white rounded-3xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
                 <div className="bg-gray-100 rounded-2xl p-4 overflow-hidden flex items-center justify-center">
                   <img
                     src="https://images.unsplash.com/photo-1551434678-e076c223a692?w=400&h=600&fit=crop"
@@ -160,7 +160,7 @@ export default function WorkShowcase() {
             </div>
 
             {/* Item 5 - Music Player */}
-            <div className="lg:col-span-4 bg-white rounded-3xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
+            <div className="md:col-span-4 bg-white rounded-3xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
               <div className="bg-gray-100 rounded-2xl p-4 overflow-hidden flex items-center justify-center min-h-[200px]">
                 <img
                   src="https://images.unsplash.com/photo-1611162616305-c69b3fa7fbe0?w=400&h=600&fit=crop"
@@ -170,7 +170,7 @@ export default function WorkShowcase() {
               </div>
             </div>
 
-            <div className="lg:col-span-4 bg-white rounded-3xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
+            <div className="md:col-span-4 bg-white rounded-3xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
               <div className="bg-gray-100 rounded-2xl p-4 overflow-hidden">
                 <img
                   src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop&flip=h"
@@ -181,11 +181,11 @@ export default function WorkShowcase() {
             </div>
 
             {/* Item 6 - CTA Card */}
-            <div className="lg:col-span-4 bg-gradient-to-br from-[#FF6B35] to-[#ff8556] rounded-3xl p-8 shadow-xl flex flex-col justify-center items-center text-center text-white min-h-[200px] hover:shadow-2xl transition-all duration-300 hover:-translate-y-2">
-              <h3 className="text-3xl sm:text-4xl font-bold mb-4 leading-tight">
+            <div className="md:col-span-4 bg-gradient-to-br from-[#FF6B35] to-[#ff8556] rounded-3xl p-8 shadow-xl flex flex-col justify-center items-center text-center text-white min-h-[200px] hover:shadow-2xl transition-all duration-300 hover:-translate-y-2">
+              <h3 className="text-2xl lg:text-4xl font-bold mb-4 leading-tight">
                 Ready For Your Work Create One
               </h3>
-              <button className="bg-white text-[#FF6B35] px-8 py-4 rounded-full font-semibold hover:bg-gray-50 transition-colors flex items-center gap-3 group mt-4">
+              <button className="bg-white text-[#FF6B35] lg:px-8 px-4 py-1 lg:py-4 rounded-full font-semibold hover:bg-gray-50 transition-colors flex items-center gap-3 group mt-4">
                 See More
                 <div className="bg-white rounded-full p-2 group-hover:bg-gray-100 transition-colors">
                   <FaChevronRight className="text-[#FF6B35] text-sm" />

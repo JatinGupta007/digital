@@ -112,11 +112,12 @@ const teamMembers = [
 
 export default function About() {
   return (
-    <main>
+    <main className="overflow-hidden">
       <HeroSection data={aboutSectionData} />
 
       <CommunitySection />
 
+      {/* digital solutions Section */}
       <section className="py-16 px-6 md:px-8 lg:px-16 bg-white">
         <div className="max-w-7xl mx-auto">
           {/* Header */}
@@ -142,7 +143,7 @@ export default function About() {
             {services.map((service) => (
               <div
                 key={service.id}
-                className={`group rounded-3xl p-8 transition-all duration-300 hover:shadow-2xl hover:bg-[#FF6B35] hover:text-white`}
+                className={`group rounded-3xl lg:p-8 transition-all duration-300 hover:shadow-2xl hover:bg-[#FF6B35] hover:text-white`}
               >
                 {/* Icon */}
                 <div
@@ -156,9 +157,9 @@ export default function About() {
 
                 {/* Description */}
                 <p
-                  className={`leading-relaxed mb-6 transition-colors duration-300 w-sm ${
+                  className={`leading-relaxed mb-6 transition-colors duration-300 max-w-sm ${
                     service.defaultOrange
-                      ? "text"
+                      ? ""
                       : "text-gray-600 group-hover:text-white/90"
                   }`}
                 >

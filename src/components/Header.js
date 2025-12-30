@@ -134,7 +134,7 @@ export default function Navbar() {
                 {openDropdown && (
                   <div className="flex flex-col bg-white rounded-3xl p-3">
                     <Link
-                      href="/services/web-desin"
+                      href="/services/web-design"
                       className="font-medium py-2"
                     >
                       Web Design

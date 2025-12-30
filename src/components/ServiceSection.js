@@ -34,11 +34,11 @@ export default function ServiceSection() {
         {/* Services Cards Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {/* Card 1 - Web Design */}
-          <div className="bg-gray-50 shadow rounded-3xl p-8 hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+          <div className="bg-gray-50 shadow rounded-3xl p-4 md:p-7 hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
             {/* Illustration */}
-            <div className="bg-gray-50 rounded-2xl p-6 mb-6 h-64 relative overflow-hidden">
+            <div className="bg-gray-50 rounded-2xl  md:p-4 mb-6 h-64 relative overflow-hidden">
               {/* Browser window mockup */}
-              <div className="bg-white rounded-lg p-3 h-full">
+              <div className="bg-white rounded-lg p-3 h-full shadow-md">
                 {/* Browser dots */}
                 <div className="flex gap-1.5 mb-3">
                   <div className="w-2.5 h-2.5 bg-[#FF6B35] rounded-full"></div>
@@ -88,9 +88,9 @@ export default function ServiceSection() {
           </div>
 
           {/* Card 2 - Web Development */}
-          <div className="bg-gray-50 rounded-3xl p-8 shadow hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+          <div className="bg-gray-50 rounded-3xl p-4 md:p-7 shadow hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
             {/* Illustration */}
-            <div className="bg-gray-50 rounded-2xl p-6 mb-6 h-64 relative overflow-hidden">
+            <div className="bg-gray-50 rounded-2xl md:p-4 mb-6 h-64 relative overflow-hidden">
               {/* Document mockup */}
               <div className="bg-white rounded-lg shadow-md p-4 h-full">
                 {/* Header with dot */}
@@ -139,9 +139,9 @@ export default function ServiceSection() {
           </div>
 
           {/* Card 3 - Digital Marketing */}
-          <div className="bg-gray-50 rounded-3xl p-8 shadow hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+          <div className="bg-gray-50 rounded-3xl p-4 md:p-7 shadow hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
             {/* Illustration */}
-            <div className="bg-gray-50 rounded-2xl p-6 mb-6 h-64 relative overflow-hidden">
+            <div className="bg-gray-50 rounded-2xl md:p-4 mb-6 h-64 relative overflow-hidden">
               {/* Social media mockup */}
               <div className="bg-white rounded-lg shadow-md p-4 h-full relative">
                 {/* Social icons floating around */}
